@@ -311,12 +311,39 @@ html {
 }
 
 /* Academic Services Enhancements */
+.service-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+@media screen and (min-width: 900px) {
+    .service-grid {
+        grid-template-columns: minmax(280px, 1fr) 2fr;
+        grid-template-rows: auto 1fr;
+        grid-template-areas:
+            "chair conference"
+            "journal conference";
+    }
+
+    .service-chair {
+        grid-area: chair;
+    }
+
+    .service-conference {
+        grid-area: conference;
+    }
+
+    .service-journal {
+        grid-area: journal;
+    }
+}
+
 .service-box {
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
     border: 1px solid rgba(0, 0, 0, 0.05);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
-    margin-bottom: 1.5rem;
+    height: 100%;
     background: #ffffff;
 }
 
