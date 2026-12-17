@@ -27,6 +27,12 @@ body {
     transition: transform 0.3s ease;
 }
 
+@media screen and (max-width: 768px) {
+    .portrait {
+        max-width: 180px;
+    }
+}
+
 .footer .footer-links a {
     font-size: 25px;
     color: #000;
